@@ -59,16 +59,16 @@ public class Main {
         System.out.println(Arrays.toString(inputArray4));
         System.out.println(Arrays.toString(outputArray4));
 //5 задание
-        int [] inputArray = {1200,1500,-100,2300,4100};
-        char[] outputArrays = new char [inputArray.length];
-        for (int i = 0; i < inputArray.length; i++) {
-            if (inputArray[i]>0) {
-                outputArrays[i] = '+';
+        int [] inputArray5 = {1200,1500,-100,2300,4100};
+        char[] outputArrays5 = new char [inputArray5.length];
+        for (int i = 0; i < inputArray5.length; i++) {
+            if (inputArray5[i]>0) {
+                outputArrays5[i] = '+';
             }else{
-                outputArrays[i]='-';
+                outputArrays5[i]='-';
             }
         }
-        System.out.println(Arrays.toString(inputArray));
-        System.out.println(Arrays.toString(outputArrays));
+        System.out.println(Arrays.toString(inputArray5));
+        System.out.println(Arrays.toString(outputArrays5));
     }
 }
