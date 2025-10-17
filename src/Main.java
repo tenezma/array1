@@ -31,7 +31,7 @@ public class Main {
         float[] inputArray2 = {12000f, 10000f, 17000f, 15000f};
         float[] outputArray2 = new float[inputArray2.length];
         for (int i = 0; i < inputArray2.length; i++) {
-            outputArray2[i] = inputArray2[i] * 1.13f;
+            outputArray2[i] = inputArray2[i] * 0.13f;
         }
         System.out.println(Arrays.toString(inputArray2));
         System.out.println(Arrays.toString(outputArray2));
@@ -53,21 +53,20 @@ public class Main {
             if (inputArray4[i] > 0) {
                 outputArray4[i] = true;
             } else {
-                break;
             }
         }
         System.out.println(Arrays.toString(inputArray4));
         System.out.println(Arrays.toString(outputArray4));
 //5 задание
         int[] inputArray5 = {1200, 1500, -100, 2300, 4100};
-        char[] outputArrays5 = new char[inputArray5.length];
+        int[] outputArrays5 = new int[1];
+        int iteration = 0;
         for (int i = 0; i < inputArray5.length; i++) {
             if (inputArray5[i] > 0) {
-                outputArrays5[i] = '+';
-            } else {
-                outputArrays5[i] = '-';
+                iteration++;
             }
         }
+        outputArrays5[0]=iteration;
         System.out.println(Arrays.toString(inputArray5));
         System.out.println(Arrays.toString(outputArrays5));
     }
